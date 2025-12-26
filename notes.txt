@@ -1,0 +1,2 @@
+These notes are inside the project folder.
+
