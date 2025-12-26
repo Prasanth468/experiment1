@@ -1,2 +1,2 @@
-These notes are inside the project folder.
+Bug fixed: corrected spelling errors
 
